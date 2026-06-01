@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterAgentResponse": [
+      {
+        "command": "python .cursor/hooks/servo_rotate.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
