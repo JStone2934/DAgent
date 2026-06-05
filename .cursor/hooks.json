@@ -1,10 +1,17 @@
 {
   "version": 1,
   "hooks": {
+    "afterFileEdit": [
+      {
+        "command": "python .cursor/hooks/servo_after_file_edit.py",
+        "matcher": "Write",
+        "timeout": 10
+      }
+    ],
     "afterAgentResponse": [
       {
         "command": "python .cursor/hooks/servo_rotate.py",
-        "timeout": 5
+        "timeout": 10
       }
     ]
   }
